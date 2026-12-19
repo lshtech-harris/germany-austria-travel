@@ -1,0 +1,143 @@
+/* ==========================================================================
+   Germany & Austria Christmas Travel Companion 2026 - Winter Magazine System
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&family=Outfit:wght@300;400;500;600;700;800;900&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@400;600;700;900&display=swap');
+
+:root {
+  /* Color Palette - Alpine Christmas Market & Imperial Winter */
+  --bg-washi: #FAF8F5;          /* 溫潤冬雪象牙米白 */
+  --bg-card: #FFFFFF;           /* 純白卡片 */
+  --text-primary: #1E293B;      /* 深藍灰主字體 (Slate-800) */
+  --text-body: #475569;         /* 內文灰 (Slate-600) */
+  --text-muted: #64748B;        /* 輔助文字 (Slate-500) */
+
+  /* Christmas Market Wine Red (Primary) */
+  --accent-wine: #9F1239;       /* 熱紅酒聖誕深紅 (Rose-800) */
+  --accent-wine-dark: #881337;  /* 勃艮第深酒紅 */
+  --accent-wine-light: #FFF1F2; /* 淺酒紅底 */
+
+  /* Alpine Pine Green */
+  --accent-pine: #166534;       /* 阿爾卑斯松柏綠 */
+  --accent-pine-light: #F0FDF4; /* 淺松柏綠 */
+
+  /* Warm Market Lights Gold */
+  --accent-gold: #B45309;       /* 聖誕燈飾暖金 */
+  --accent-gold-light: #FEF3C7; /* 香檳金淺背景 */
+
+  /* Imperial Vienna / Alpine Blue */
+  --accent-alpine: #1E40AF;     /* 阿爾卑斯冰川藍 */
+  --accent-alpine-light: #EFF6FF;
+
+  --border-light: #E2E8F0;
+  --shadow-2xs: 0 1px 3px rgba(30, 41, 59, 0.04);
+  --shadow-soft: 0 4px 20px -2px rgba(30, 41, 59, 0.05);
+  --shadow-card: 0 8px 30px rgba(30, 41, 59, 0.08);
+  --shadow-float: 0 12px 35px rgba(30, 41, 59, 0.12);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: 'Outfit', 'Noto Sans TC', -apple-system, sans-serif;
+  background-color: var(--bg-washi);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-washi);
+  line-height: 1.6;
+  padding-bottom: calc(5.25rem + env(safe-area-inset-bottom));
+}
+
+/* Typography */
+.font-serif-title {
+  font-family: 'Playfair Display', 'Noto Serif TC', 'Cinzel', serif;
+}
+
+.font-sans-tc {
+  font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+}
+
+/* Glassmorphism Header & Bottom Nav */
+.glass-header {
+  background: rgba(250, 248, 245, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border-light);
+}
+
+/* Custom Shadows */
+.shadow-2xs { box-shadow: var(--shadow-2xs); }
+.shadow-soft { box-shadow: var(--shadow-soft); }
+.shadow-card { box-shadow: var(--shadow-card); }
+.shadow-float { box-shadow: var(--shadow-float); }
+
+/* Scrollbar Hide */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s ease-out forwards;
+}
+
+.active-scale:active {
+  transform: scale(0.97);
+}
+
+/* Country & Festive Badges */
+.badge-de {
+  background-color: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FDE68A;
+}
+
+.badge-at {
+  background-color: #FFF1F2;
+  color: #9F1239;
+  border: 1px solid #FECDD3;
+}
+
+.badge-alpine {
+  background-color: #EFF6FF;
+  color: #1E40AF;
+  border: 1px solid #BFDBFE;
+}
+
+.badge-xmas {
+  background-color: #F0FDF4;
+  color: #166534;
+  border: 1px solid #BBF7D0;
+}
+
+/* Checklist Completed Item */
+.check-item-done {
+  text-decoration: line-through;
+  opacity: 0.55;
+}

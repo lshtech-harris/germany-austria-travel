@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>GERMANY & AUSTRIA 2026 | 德奧聖誕市集 4 人冬遊 Travel Companion</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./tripData.js"></script>
+  <script src="./js/app.js"></script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1E293B] antialiased selection:bg-[#FFE4E6] selection:text-[#9F1239]">
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 glass-header px-4 py-3 shadow-sm">
+    <div class="max-w-md mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-2xl bg-[#9F1239] text-white flex items-center justify-center font-bold text-base shadow-sm">
+          🎄
+        </div>
+        <div>
+          <span class="text-[10px] font-extrabold tracking-widest text-[#9F1239] uppercase block">TRAVEL COMPANION</span>
+          <h1 class="text-base font-black text-[#1E293B] tracking-tight leading-none font-serif-title">GERMANY & AUSTRIA 2026</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 bg-[#FFF1F2] px-2.5 py-1 rounded-full text-[11px] font-bold text-[#9F1239] border border-[#FECDD3]">
+        <span>12/19 – 12/26</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-md mx-auto px-4 pt-4 space-y-6">
+
+    <!-- Hero Section (European Winter Christmas Magazine Style) -->
+    <section class="relative h-[390px] rounded-3xl overflow-hidden shadow-float border border-stone-200/80 group bg-[#1E293B]">
+      <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?q=80&w=1200&auto=format&fit=crop" alt="Germany & Austria Christmas Markets" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
+      <div class="absolute inset-0 bg-gradient-to-t from-[#1E293B]/95 via-[#1E293B]/45 to-transparent"></div>
+
+      <div class="absolute inset-0 p-6 flex flex-col justify-between text-white">
+        <!-- Top Badges -->
+        <div class="flex items-center justify-between gap-2">
+          <span class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase border border-white/30 text-white">
+            VOL. 03 • LONDON ➔ DE ➔ AT ➔ CZ
+          </span>
+          <span class="text-xs font-semibold bg-[#9F1239]/90 backdrop-blur-md px-2.5 py-1 rounded-full text-rose-50 border border-white/20 whitespace-nowrap">
+            8D7N 聖誕冬遊
+          </span>
+        </div>
+
+        <!-- Bottom Cover Content -->
+        <div class="space-y-4">
+          <div>
+            <p class="text-xs font-semibold tracking-widest text-[#FEF3C7] uppercase mb-1 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-[#F59E0B]"></span>
+              <span>慕尼黑 • 紐倫堡 • 薩爾斯堡 • 國王湖 • 維也納</span>
+            </p>
+            <h2 class="text-3xl font-black tracking-tight leading-tight font-serif-title text-white drop-shadow-md">
+              ALPINE CHRISTMAS<br/>& IMPERIAL WINTER
+            </h2>
+            <p class="text-xs font-medium text-stone-200 mt-1 tracking-wide">
+              2026.12.19 (六) – 12.26 (六) • 4 人同行 • 10 大聖誕市集
+            </p>
+          </div>
+
+          <!-- Start Journey CTA Button -->
+          <a href="./day1.html" class="w-full py-3.5 px-6 bg-[#9F1239] hover:bg-[#881337] text-white font-bold text-sm rounded-2xl shadow-float flex items-center justify-center gap-2.5 transition-all duration-200 active-scale border border-white/20">
+            <span>Start Journey (開啟 Day 1 慕尼黑)</span>
+            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Action Navigation Cards (2-Grid: Christmas Guide & Transit Guide) -->
+    <div class="grid grid-cols-2 gap-3">
+      <!-- Christmas Guide & Grocery Checklist Card -->
+      <a href="christmas_guide.html" class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all flex flex-col justify-between group">
+        <div class="flex items-center justify-between mb-2">
+          <span class="w-8 h-8 rounded-xl bg-[#FFF1F2] text-[#9F1239] flex items-center justify-center text-base font-black">🎄</span>
+          <span class="text-[10px] font-bold text-stone-400 group-hover:text-[#9F1239] transition-colors">10 市集＋清單 ➔</span>
+        </div>
+        <div>
+          <h3 class="text-sm font-black text-[#1E293B]">市集＆聖誕攻略</h3>
+          <p class="text-[11px] text-stone-500 mt-0.5">營業時間・平安夜採買清單</p>
+        </div>
+      </a>
+
+      <!-- Transit Guide Card -->
+      <a href="transport_guide.html" class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all flex flex-col justify-between group">
+        <div class="flex items-center justify-between mb-2">
+          <span class="w-8 h-8 rounded-xl bg-[#EFF6FF] text-[#1E40AF] flex items-center justify-center text-base font-black">🚆</span>
+          <span class="text-[10px] font-bold text-stone-400 group-hover:text-[#1E40AF] transition-colors">4 人省錢票 ➔</span>
+        </div>
+        <div>
+          <h3 class="text-sm font-black text-[#1E293B]">德奧交通指南</h3>
+          <p class="text-[11px] text-stone-500 mt-0.5">火車時刻・840巴士・邦票</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Critical Holiday & Transit Alert Banner -->
+    <div class="bg-gradient-to-r from-[#FFF1F2] to-[#FFFBEB] rounded-2xl p-4 border border-[#FECDD3] text-[#881337] space-y-2 shadow-2xs">
+      <div class="flex items-center gap-2">
+        <span class="text-base">⚠️</span>
+        <h4 class="text-xs font-black uppercase tracking-wider">聖誕節期核心交通＆防雷總覽</h4>
+      </div>
+      <div class="text-xs leading-relaxed text-[#7F1D1D] space-y-1">
+        <p>• <strong>12/19 (六)</strong>：倫敦 <strong>07:05</strong> ➔ 梅明根 <strong>09:45</strong> ➔ 火車 <strong>12:01–13:05</strong> 抵慕尼黑（把握週六買 Dallmayr，隔天週日商店公休！）。</p>
+        <p>• <strong>12/23 (三)</strong>：<strong>07:45</strong> Salzburg Hbf <strong>J 月台</strong>搭 08:10 的 840 巴士去國王湖（早於 09:00，買 <strong>RVO 日票</strong>免用邦票）。</p>
+        <p>• <strong>12/24 (四・平安夜)</strong>：<strong>上午先在薩爾斯堡超市買齊 12/25 食材！</strong>12:11 ➔ 14:56 抵維也納時一般超市已於 13:00 打烊，市政廳市集開到 <strong>18:30</strong>。</p>
+        <p>• <strong>12/26 (六)</strong>：維也納悠閒半日後，搭 <strong>16:00 火車</strong>前往捷克 🇨🇿！</p>
+      </div>
+    </div>
+
+    <!-- Daily Itinerary Selector (Days 1 to 8) -->
+    <section class="space-y-3">
+      <div class="flex items-center justify-between px-1">
+        <h3 class="text-sm font-black text-[#1E293B] uppercase tracking-wider flex items-center gap-1.5">
+          <span>📅</span> <span>每日行程導覽 (Daily Itineraries)</span>
+        </h3>
+        <span class="text-[11px] font-semibold text-stone-400">8 Days Overview</span>
+      </div>
+
+      <!-- Day 1 Card -->
+      <a href="day1.html" class="block bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-[#FEF3C7] text-[#92400E] font-extrabold text-[10px] px-2 py-0.5 rounded-md">DAY 1</span>
+              <span class="text-xs text-stone-500 font-semibold">12/19 (六) • 🇩🇪 慕尼黑</span>
+              <span class="bg-[#FFF1F2] text-[#9F1239] text-[10px] font-bold px-1.5 py-0.5 rounded">✈️ 07:05 ➔ 13:05</span>
+            </div>
+            <h4 class="text-base font-black text-[#1E293B] mt-1 font-serif-title">倫敦飛梅明根 ➔ 慕尼黑老城・穀物市場・Dallmayr・主市集點燈</h4>
+          </div>
+          <span class="text-[#9F1239] text-xs font-bold mt-1 whitespace-nowrap">查看 ➔</span>
+        </div>
+        <p class="text-xs text-stone-600 line-clamp-2">
+          13:05 抵慕尼黑 → 卡爾廣場 → 森德靈門＆阿桑教堂 → Viktualienmarkt 午餐 → 聖彼得＆聖母教堂 → Dallmayr 採買 → 瑪利亞廣場市集點燈 → 皇家啤酒屋。
+        </p>
+      </a>
+
+      <!-- Day 2 Card -->
+      <a href="day2.html" class="block bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-[#FEF3C7] text-[#92400E] font-extrabold text-[10px] px-2 py-0.5 rounded-md">DAY 2</span>
+              <span class="text-xs text-stone-500 font-semibold">12/20 (日) • 🇩🇪 慕尼黑</span>
+              <span class="bg-[#F0FDF4] text-[#166534] text-[10px] font-bold px-1.5 py-0.5 rounded">👑 王宮＆三大市集</span>
+            </div>
+            <h4 class="text-base font-black text-[#1E293B] mt-1 font-serif-title">市政廳鐘琴 ➔ 慕尼黑王宮 ➔ 王宮聖誕村 ➔ 中世紀市集 ➔ Tollwood</h4>
+          </div>
+          <span class="text-[#9F1239] text-xs font-bold mt-1 whitespace-nowrap">查看 ➔</span>
+        </div>
+        <p class="text-xs text-stone-600 line-clamp-2">
+          11:00 看鐘琴表演 → 慕尼黑王宮內部參觀 → 統帥堂＆鐵阿提納教堂 → 王宮花園＆英國花園 → 王宮庭院聖誕村 → Wittelsbacherplatz 中世紀市集 → Tollwood。
+        </p>
+      </a>
+
+      <!-- Day 3 Card -->
+      <a href="day3.html" class="block bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-[#FEF3C7] text-[#92400E] font-extrabold text-[10px] px-2 py-0.5 rounded-md">DAY 3</span>
+              <span class="text-xs text-stone-500 font-semibold">12/21 (一) • 🇩🇪 紐倫堡</span>
+              <span class="bg-[#FEF3C7] text-[#B45309] text-[10px] font-bold px-1.5 py-0.5 rounded">🏰 經典紅白市集</span>
+            </div>
+            <h4 class="text-base font-black text-[#1E293B] mt-1 font-serif-title">工匠廣場 ➔ 皇帝堡全景 ➔ 彩色木筋屋 ➔ 河岸夕陽 ➔ 紐倫堡聖誕市集</h4>
+          </div>
+          <span class="text-[#B45309] text-xs font-bold mt-1 whitespace-nowrap">查看 ➔</span>
+        </div>
+        <p class="text-xs text-stone-600 line-clamp-2">
+          10:56 ➔ 12:02 抵紐倫堡 → 國王塔＆工匠廣場 → 聖勞倫斯教堂 → 皇帝堡 Kaiserburg → 杜勒之家 → Weißgerbergasse → Maxbrücke 河岸 → 16:15 進主聖誕市集。
+        </p>
+      </a>
+
+      <!-- Day 4 Card -->
+      <a href="day4.html" class="block bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-[#FFF1F2] text-[#9F1239] font-extrabold text-[10px] px-2 py-0.5 rounded-md">DAY 4</span>
+              <span class="text-xs text-stone-500 font-semibold">12/22 (二) • 🇩🇪 ➔ 🇦🇹 薩爾斯堡</span>
+              <span class="bg-[#EFF6FF] text-[#1E40AF] text-[10px] font-bold px-1.5 py-0.5 rounded">🌅 城堡日落＆溜冰</span>
+            </div>
+            <h4 class="text-base font-black text-[#1E293B] mt-1 font-serif-title">糧食胡同 ➔ 霍恩薩爾斯堡要塞日落 ➔ 大教堂＆Sternadvent 市集</h4>
+          </div>
+          <span class="text-[#9F1239] text-xs font-bold mt-1 whitespace-nowrap">查看 ➔</span>
+        </div>
+        <p class="text-xs text-stone-600 line-clamp-2">
+          10:25 ➔ 13:21 抵薩爾斯堡 → 糧食胡同＆莫札特出生地 → 搭纜車上霍恩薩爾斯堡要塞看日落 → 大教堂市集 → 19:00 前逛 Sternadvent 隱藏市集 → Mozartplatz 溜冰。
+        </p>
+      </a>
+
+      <!-- Day 5 Card -->
+      <a href="day5.html" class="block bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-[#EFF6FF] text-[#1E40AF] font-extrabold text-[10px] px-2 py-0.5 rounded-md">DAY 5</span>
+              <span class="text-xs text-stone-500 font-semibold">12/23 (三) • 🇩🇪 國王湖＆貝希特斯加登</span>
+              <span class="bg-[#EFF6FF] text-[#1E40AF] text-[10px] font-bold px-1.5 py-0.5 rounded">⛰️ 遊船＋雪山纜車</span>
+            </div>
+            <h4 class="text-base font-black text-[#1E293B] mt-1 font-serif-title">840 巴士直達國王湖 ➔ 紅洋蔥教堂 ➔ Jenner 雪山纜車 ➔ 小鎮聖誕市集</h4>
+          </div>
+          <span class="text-[#1E40AF] text-xs font-bold mt-1 whitespace-nowrap">查看 ➔</span>
+        </div>
+        <p class="text-xs text-stone-600 line-clamp-2">
+          07:45 J 月台 → 08:10 840 巴士 → 10:15 遊船往聖巴多羅買教堂 → 13:40 Jennerbahn 雪山纜車午餐 → 16:30 貝希特斯加登聖誕市集 → 17:45 巴士回薩爾斯堡。
+        </p>
+      </a>
+
+      <!-- Day 6 Card -->
+      <a href="day6.html" class="block bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-[#FFF1F2] text-[#9F1239] font-extrabold text-[10px] px-2 py-0.5 rounded-md">DAY 6</span>
+              <span class="text-xs text-stone-500 font-semibold">12/24 (四) • 🇦🇹 維也納</span>
+              <span class="bg-[#FFF1F2] text-[#9F1239] text-[10px] font-bold px-1.5 py-0.5 rounded">🌟 平安夜特輯</span>
+            </div>
+            <h4 class="text-base font-black text-[#1E293B] mt-1 font-serif-title">薩爾斯堡晨間採買 ➔ 維也納市政廳市集 ➔ 霍夫堡 ➔ 老城水晶燈飾</h4>
+          </div>
+          <span class="text-[#9F1239] text-xs font-bold mt-1 whitespace-nowrap">查看 ➔</span>
+        </div>
+        <p class="text-xs text-stone-600 line-clamp-2">
+          上午採買 12/25 聖誕食材 → 12:11 ➔ 14:56 抵維也納 → 16:15 衝市政廳聖誕市集 (18:30 關) → 霍夫堡＆英雄廣場 → Graben 燈飾 → 聖史蒂芬大教堂夜景。
+        </p>
+      </a>
+
+      <!-- Day 7 Card -->
+      <a href="day7.html" class="block bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-[#F0FDF4] text-[#166534] font-extrabold text-[10px] px-2 py-0.5 rounded-md">DAY 7</span>
+              <span class="text-xs text-stone-500 font-semibold">12/25 (五) • 🇦🇹 維也納</span>
+              <span class="bg-[#F0FDF4] text-[#166534] text-[10px] font-bold px-1.5 py-0.5 rounded">🎄 聖誕節＆自煮大餐</span>
+            </div>
+            <h4 class="text-base font-black text-[#1E293B] mt-1 font-serif-title">美泉宮皇室巡禮 ➔ 美泉宮聖誕市集 ➔ 4 人公寓溫馨自煮聖誕大餐</h4>
+          </div>
+          <span class="text-[#166534] text-xs font-bold mt-1 whitespace-nowrap">查看 ➔</span>
+        </div>
+        <p class="text-xs text-stone-600 line-clamp-2">
+          10:00 睡到自然醒吃早餐 → 12:00 美泉宮內部參觀 → 13:30 美泉宮聖誕市集吃小吃逛攤 → 15:30 自由活動/救急超市補貨 → 17:00 四人合力準備聖誕晚餐！
+        </p>
+      </a>
+
+      <!-- Day 8 Card -->
+      <a href="day8.html" class="block bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft hover:shadow-md transition-all space-y-2.5">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="bg-[#EFF6FF] text-[#1E40AF] font-extrabold text-[10px] px-2 py-0.5 rounded-md">DAY 8</span>
+              <span class="text-xs text-stone-500 font-semibold">12/26 (六) • 🇦🇹 ➔ 🇨🇿</span>
+              <span class="bg-[#EFF6FF] text-[#1E40AF] text-[10px] font-bold px-1.5 py-0.5 rounded">🚄 16:00 往捷克</span>
+            </div>
+            <h4 class="text-base font-black text-[#1E293B] mt-1 font-serif-title">維也納百年咖啡廳早午餐 ➔ 美景宮/市區悠閒收尾 ➔ 16:00 前往捷克</h4>
+          </div>
+          <span class="text-[#1E40AF] text-xs font-bold mt-1 whitespace-nowrap">查看 ➔</span>
+        </div>
+        <p class="text-xs text-stone-600 line-clamp-2">
+          聖史蒂芬節悠閒早晨 → 退房寄行李 → Café Central / Sacher 維也納百年咖啡館 → 美景宮《吻》或市政廳市集最終日 → 15:20 抵車站搭 16:00 火車去捷克！
+        </p>
+      </a>
+    </section>
+
+    <!-- Emergency & Support Card -->
+    <section class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2.5">
+      <h4 class="text-xs font-black text-[#1E293B] uppercase tracking-wider flex items-center gap-1.5">
+        <span>🆘</span> <span>緊急求助與駐外代表處 (德奧適用)</span>
+      </h4>
+      <div class="grid grid-cols-2 gap-2 text-xs">
+        <div class="bg-stone-50 p-2.5 rounded-xl border border-stone-200/60">
+          <span class="text-[10px] font-bold text-stone-400 block">歐盟通用緊急救援</span>
+          <p class="font-black text-[#9F1239] text-sm">112</p>
+          <span class="text-[10px] text-stone-500">警消救護 (德警 110 / 奧警 133)</span>
+        </div>
+        <div class="bg-stone-50 p-2.5 rounded-xl border border-stone-200/60">
+          <span class="text-[10px] font-bold text-stone-400 block">駐德國慕尼黑辦事處</span>
+          <p class="font-black text-[#1E293B] text-xs mt-0.5">+49-175-576-3056</p>
+          <span class="text-[10px] text-stone-500">巴伐利亞急難救助專線</span>
+        </div>
+        <div class="col-span-2 bg-stone-50 p-2.5 rounded-xl border border-stone-200/60 flex items-center justify-between">
+          <div>
+            <span class="text-[10px] font-bold text-stone-400 block">駐奧地利台北經濟文化代表處 (維也納・薩爾斯堡)</span>
+            <p class="font-black text-[#1E293B] text-xs mt-0.5">+43-664-345-0455</p>
+          </div>
+          <span class="text-[10px] bg-rose-50 text-[#9F1239] font-bold px-2 py-0.5 rounded-md border border-rose-200">24H 急難專線</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bottom Navigation Bar (4 Tabs, No Ledger) -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 glass-nav px-6 py-2">
+    <div class="max-w-md mx-auto flex items-center justify-between text-[11px] font-bold text-stone-500">
+      <a href="index.html" class="flex flex-col items-center gap-1 text-[#9F1239]">
+        <svg class="w-5 h-5 text-[#9F1239]" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+        </svg>
+        <span>首頁</span>
+      </a>
+
+      <a href="day1.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+        </svg>
+        <span>行程</span>
+      </a>
+
+      <a href="christmas_guide.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+        </svg>
+        <span>市集攻略</span>
+      </a>
+
+      <a href="transport_guide.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+        </svg>
+        <span>交通</span>
+      </a>
+    </div>
+  </nav>
+
+</body>
+</html>

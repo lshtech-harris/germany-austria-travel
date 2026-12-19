@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Day 4 薩爾斯堡要塞日落＆雙市集 | 德奧聖誕 Travel Companion</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./tripData.js"></script>
+  <script src="./js/app.js"></script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1E293B] antialiased selection:bg-[#FFE4E6] selection:text-[#9F1239]">
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 glass-header px-4 py-3 shadow-sm">
+    <div class="max-w-md mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <a href="./index.html" class="p-2 -ml-2 rounded-full hover:bg-stone-200/50 text-[#1E293B] transition-colors" aria-label="返回首頁">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+        </a>
+        <div>
+          <h1 class="text-base font-black text-[#1E293B] leading-tight font-serif-title">Day 4 行程規劃</h1>
+          <p class="text-[11px] text-stone-500 font-medium">2026.12.22 (週二) • 🇦🇹 薩爾斯堡</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 bg-[#FFF1F2] px-2.5 py-1 rounded-full text-[11px] font-bold text-[#9F1239] border border-[#FECDD3]">
+        <span>Day 4 / 8</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-md mx-auto px-4 pt-4 space-y-6">
+
+    <!-- Day Selector Tabs -->
+    <div class="flex items-center gap-1.5 bg-white p-1.5 rounded-2xl border border-[#E2E8F0] shadow-soft overflow-x-auto no-scrollbar">
+      <a href="./day1.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 1</a>
+      <a href="./day2.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 2</a>
+      <a href="./day3.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 3</a>
+      <a href="./day4.html" data-active-day="true" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap bg-[#9F1239] text-white shadow-soft">Day 4</a>
+      <a href="./day5.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 5</a>
+      <a href="./day6.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 6</a>
+      <a href="./day7.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 7</a>
+      <a href="./day8.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 8</a>
+    </div>
+
+    <!-- Day Header & Route Card -->
+    <section class="bg-white rounded-3xl p-5 border border-[#E2E8F0] shadow-soft space-y-4">
+      <div class="space-y-2">
+        <div class="flex items-center justify-between">
+          <span class="bg-[#FFF1F2] text-[#9F1239] font-black px-3 py-1 rounded-xl text-xs">
+            DAY 4 • 2026 / 12 / 22 (二)
+          </span>
+          <div class="flex items-center gap-1">
+            <a href="./day3.html" class="p-1.5 rounded-lg border border-stone-200 hover:bg-stone-100 text-[#1E293B]" title="返回 Day 3">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </a>
+            <a href="./day5.html" class="p-1.5 rounded-lg border border-stone-200 hover:bg-stone-100 text-[#1E293B]" title="前往 Day 5">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="text-xl font-black text-[#1E293B] font-serif-title leading-tight">
+          糧食胡同 ➔ 霍恩薩爾斯堡要塞日落 ➔ 大教堂市集 ➔ Sternadvent ➔ 溜冰
+        </h2>
+
+        <div class="inline-flex items-center gap-1.5 bg-[#FAF8F5] px-3 py-1.5 rounded-full text-xs font-semibold text-[#9F1239] border border-stone-200">
+          <span>📍</span>
+          <span>糧食胡同 → 霍恩薩爾斯堡要塞 → 大教堂市集 → Sternadvent → Mozartplatz</span>
+        </div>
+      </div>
+
+      <!-- Real-Time Weather Widget -->
+      <div id="weather-widget" data-date="2026-12-22" data-lat="47.8095" data-lon="13.0550" data-timezone="Europe/Vienna" data-city="薩爾斯堡 Salzburg" data-fallback-temp="1°C" data-fallback-desc="阿爾卑斯山城 • 日落 16:20" data-fallback-range="高 2° / 低 -4°" class="bg-gradient-to-r from-[#FFF1F2]/60 via-[#FFFBEB] to-white p-3 rounded-2xl border border-[#FECDD3] shadow-2xs">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <span id="weather-icon" class="text-2xl animate-pulse">❄️</span>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <span id="weather-city" class="font-bold text-xs text-[#1E293B]">薩爾斯堡 Salzburg</span>
+                <span id="weather-badge" class="text-[9px] font-black bg-[#9F1239] text-white px-1.5 py-0.5 rounded-md tracking-wider">12/22 預報</span>
+              </div>
+              <span id="weather-desc" class="text-[11px] text-stone-600 font-medium">連線更新中...</span>
+            </div>
+          </div>
+          <div class="text-right">
+            <div id="weather-temp" class="text-xl font-black text-[#9F1239] leading-none">--°C</div>
+            <div id="weather-range" class="text-[10px] text-stone-500 font-bold mt-1">高 --° / 低 --°</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Essential Tips & Reminders -->
+    <section class="bg-[#FFFBEB] rounded-2xl p-4 border border-[#FDE68A] space-y-2">
+      <div class="flex items-center gap-1.5 text-[#92400E] font-black text-xs uppercase tracking-wider">
+        <span>💡</span> <span>Day 4 關鍵時段提醒（城堡＆隱藏市集）</span>
+      </div>
+      <ul class="text-xs text-[#78350F] space-y-1.5 list-disc list-inside leading-relaxed">
+        <li><strong>要塞 16:30 最後入場／17:00 關門</strong>：抵達後別拖，放好行李搭公車直奔老城，14:50 搭纜車上山剛好收穫夕陽＋老城初亮燈火！</li>
+        <li><strong>Sternadvent 19:00 準時關門</strong>：已幫你排在 17:45–18:35 先去，完全不壓線！</li>
+        <li><strong>明天 07:45 要出門去國王湖</strong>：今晚建議 19:30 左右吃晚餐、21:00 左右回飯店早點睡，並先跟飯店確認免費公車卡（Guest Mobility Ticket）。</li>
+      </ul>
+    </section>
+
+    <!-- Timeline -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between px-1">
+        <h3 class="text-sm font-black text-[#1E293B] uppercase tracking-wider flex items-center gap-1.5">
+          <span>🕒</span> <span>詳細行程時間軸 (Timeline)</span>
+        </h3>
+        <a href="https://www.google.com/maps/search/?api=1&query=Hohensalzburg+Fortress" target="_blank" class="text-xs font-bold text-[#9F1239] hover:underline">開啟 Google 地圖 ↗</a>
+      </div>
+
+      <div class="space-y-3.5">
+
+        <!-- 10:25 - 13:21 Train -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-[#1E40AF] bg-[#EFF6FF] px-2 py-0.5 rounded-md">10:25 – 13:21</span>
+            <span class="text-[11px] bg-blue-50 text-blue-700 font-bold px-1.5 py-0.5 rounded">🚄 跨國火車</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">紐倫堡 ➔ 抵達薩爾斯堡 (Salzburg Hbf)</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Salzburg+Hauptbahnhof" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-[#FAF8F5] border border-stone-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            車程約 2 小時 56 分，強烈建議上車前先在紐倫堡車站買好三明治／麵包在車上當午餐，抵達就能直接衝行程！
+          </p>
+        </div>
+
+        <!-- 13:21 - 14:15 Luggage & Bus -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-stone-700 bg-stone-100 px-2 py-0.5 rounded-md">13:21 – 14:15</span>
+            <span class="text-[11px] bg-stone-100 text-stone-600 font-bold px-1.5 py-0.5 rounded">🚌 寄行李＆進城</span>
+          </div>
+          <h4 class="text-sm font-black text-[#1E293B]">飯店寄放行李 ➔ 搭公車進薩爾斯堡老城</h4>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            至飯店放行李（順便拿住宿附贈的 Guest Mobility Ticket 公車票），從車站搭無軌電車 1 / 3 / 5 / 6 號約 10 分鐘抵達老城 Rathaus 或 Ferdinand-Hanusch-Platz。
+          </p>
+        </div>
+
+        <!-- 14:15 - 14:45 Getreidegasse -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-[#9F1239] bg-[#FFF1F2] px-2 py-0.5 rounded-md">14:15 – 14:45</span>
+            <span class="text-[11px] bg-amber-50 text-amber-700 font-bold px-1.5 py-0.5 rounded">🎻 音樂之都老街</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">糧食胡同 (Getreidegasse) ＆ 莫札特出生地外觀</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Mozarts+Geburtshaus+Salzburg" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-[#FAF8F5] border border-stone-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            薩爾斯堡最具代表性的中世紀窄巷，抬頭滿街都是精緻復古的<strong>鍛鐵鏤空招牌</strong>（連麥當勞與 Zara 都是鍛鐵招牌！），在鵝黃色的<strong>莫札特出生地</strong>前打卡合照。
+          </p>
+        </div>
+
+        <!-- 14:50 - 16:40 Hohensalzburg Fortress -->
+        <div class="bg-gradient-to-br from-[#EFF6FF] to-white rounded-2xl p-4 border border-[#BFDBFE] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-white bg-[#1E40AF] px-2 py-0.5 rounded-md">14:50 – 16:40</span>
+            <span class="text-[11px] bg-blue-100 text-[#1E40AF] font-bold px-1.5 py-0.5 rounded">🌅 纜車上山拍日落</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">霍恩薩爾斯堡要塞 (Hohensalzburg Fortress) ⭐️</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Festungsbahn+Salzburg" target="_blank" class="text-[11px] text-[#1E40AF] font-bold hover:underline bg-white border border-blue-200 px-2 py-0.5 rounded-lg whitespace-nowrap">纜車站 ➔</a>
+          </div>
+          <p class="text-xs text-stone-700 leading-relaxed">
+            搭乘 <strong>Festungsbahn 齒軌纜車</strong> 1 分鐘直登中歐保存最完整的中世紀要塞！參觀公爵套房、兵器館後，在城牆觀景台守候 <strong>16:20 日落與藍調時刻</strong>，俯瞰老城巴洛克圓頂與遠方阿爾卑斯雪峰（16:35 左右搭纜車下山，纜車開至 17:00）。
+          </p>
+        </div>
+
+        <!-- 16:40 - 17:45 Domplatz Christmas Market -->
+        <div class="bg-gradient-to-br from-[#FFF1F2] to-white rounded-2xl p-4 border border-[#FECDD3] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-white bg-[#9F1239] px-2 py-0.5 rounded-md">16:40 – 17:45</span>
+            <span class="text-[11px] bg-rose-100 text-[#9F1239] font-bold px-1.5 py-0.5 rounded">🎄 主聖誕市集</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">大教堂廣場聖誕市集 (Dom- & Residenzplatz)</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Salzburger+Christkindlmarkt" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-white border border-rose-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-700 leading-relaxed">
+            纜車下山走 3 分鐘直接進市集！歐洲最古老聖誕市集之一（營業至 20:30），頭頂浪漫星海燈飾、背景就是剛去過的發光城堡。推薦喝蘋果肉桂熱潘趣酒（Apfelpunsch）＋吃奧地利炸起司球或烤馬鈴薯！
+          </p>
+        </div>
+
+        <!-- 17:45 - 18:35 Sternadvent -->
+        <div class="bg-gradient-to-br from-[#FFFBEB] to-white rounded-2xl p-4 border border-[#FDE68A] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-white bg-[#B45309] px-2 py-0.5 rounded-md">17:45 – 18:35</span>
+            <span class="text-[11px] bg-amber-100 text-[#92400E] font-bold px-1.5 py-0.5 rounded">✨ 19:00 關門前必逛</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">Sternadvent 隱藏版庭院聖誕市集 ⭐️</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Sternadvent+Salzburg" target="_blank" class="text-[11px] text-[#B45309] font-bold hover:underline bg-white border border-amber-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-700 leading-relaxed">
+            藏身在 Sternarkaden 拱廊庭院裡的質感秘境市集！少了觀光團喧鬧，木屋燈串與精選奧地利手作藝品超好拍（⚠️ 週二 <strong>19:00 準時收攤</strong>，這時段進去剛剛好！）。
+          </p>
+        </div>
+
+        <!-- 18:40 - 19:30 Mozartplatz Ice Skating -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-[#1E40AF] bg-[#EFF6FF] px-2 py-0.5 rounded-md">18:40 – 19:30</span>
+            <span class="text-[11px] bg-blue-50 text-blue-700 font-bold px-1.5 py-0.5 rounded">⛸️ 冬季限定體驗</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">Mozartplatz 戶外溜冰 (Eiszauber) 或市集續逛</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Mozartplatz+Salzburg" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-[#FAF8F5] border border-stone-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            莫札特雕像旁的露天冬季溜冰場（開至 22:00，現場可租冰鞋），依體力決定要上場滑冰或在旁邊喝熱紅酒看大家滑！也可順路再去大教堂廣場補買紀念品。
+          </p>
+        </div>
+
+        <!-- 19:30 - 20:45 Dinner -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-[#B45309] bg-[#FEF3C7] px-2 py-0.5 rounded-md">19:30 – 20:45</span>
+            <span class="text-[11px] bg-orange-50 text-orange-700 font-bold px-1.5 py-0.5 rounded">🍽️ 奧地利晚餐</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">薩爾斯堡傳統酒館晚餐 ➔ 早點回飯店</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Sternbraeu+Salzburg" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-[#FAF8F5] border border-stone-200 px-2 py-0.5 rounded-lg whitespace-nowrap">Sternbräu ➔</a>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            推薦吃奧地利招牌烤肋排、維也納炸肉排或起司麵疙瘩（Käsespätzle）：<strong>Sternbräu</strong>（就在 Sternadvent 隔壁超順路）、<strong>Zwettler's</strong> 或千年修道院餐廳 St. Peter。21:00 前回飯店睡飽，準備明天 07:45 衝國王湖！
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Bottom Prev/Next Navigation -->
+    <div class="grid grid-cols-2 gap-2.5 pt-2">
+      <a href="./day3.html" class="py-3 px-4 bg-white hover:bg-stone-50 text-[#1E293B] font-bold text-xs rounded-2xl border border-[#E2E8F0] shadow-soft flex items-center justify-center gap-1 transition-all">
+        <span>← Day 3 紐倫堡</span>
+      </a>
+      <a href="./day5.html" class="py-3 px-4 bg-[#1E40AF] hover:bg-blue-900 text-white font-bold text-xs rounded-2xl shadow-soft flex items-center justify-center gap-1 transition-all">
+        <span>Day 5 國王湖 ➔</span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 glass-nav px-6 py-2">
+    <div class="max-w-md mx-auto flex items-center justify-between text-[11px] font-bold text-stone-500">
+      <a href="index.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/></svg>
+        <span>首頁</span>
+      </a>
+      <a href="day1.html" class="flex flex-col items-center gap-1 text-[#9F1239]">
+        <svg class="w-5 h-5 text-[#9F1239]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <span>行程</span>
+      </a>
+      <a href="christmas_guide.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        <span>市集攻略</span>
+      </a>
+      <a href="transport_guide.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <span>交通</span>
+      </a>
+    </div>
+  </nav>
+
+</body>
+</html>

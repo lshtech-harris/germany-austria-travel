@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Day 2 慕尼黑王宮＋三大特色市集 | 德奧聖誕 Travel Companion</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./tripData.js"></script>
+  <script src="./js/app.js"></script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1E293B] antialiased selection:bg-[#FFE4E6] selection:text-[#9F1239]">
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 glass-header px-4 py-3 shadow-sm">
+    <div class="max-w-md mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <a href="./index.html" class="p-2 -ml-2 rounded-full hover:bg-stone-200/50 text-[#1E293B] transition-colors" aria-label="返回首頁">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+        </a>
+        <div>
+          <h1 class="text-base font-black text-[#1E293B] leading-tight font-serif-title">Day 2 行程規劃</h1>
+          <p class="text-[11px] text-stone-500 font-medium">2026.12.20 (週日) • 🇩🇪 慕尼黑王宮＆特色市集</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 bg-[#F0FDF4] px-2.5 py-1 rounded-full text-[11px] font-bold text-[#166534] border border-[#BBF7D0]">
+        <span>Day 2 / 8</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-md mx-auto px-4 pt-4 space-y-6">
+
+    <!-- Day Selector Tabs -->
+    <div class="flex items-center gap-1.5 bg-white p-1.5 rounded-2xl border border-[#E2E8F0] shadow-soft overflow-x-auto no-scrollbar">
+      <a href="./day1.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 1</a>
+      <a href="./day2.html" data-active-day="true" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap bg-[#9F1239] text-white shadow-soft">Day 2</a>
+      <a href="./day3.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 3</a>
+      <a href="./day4.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 4</a>
+      <a href="./day5.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 5</a>
+      <a href="./day6.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 6</a>
+      <a href="./day7.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 7</a>
+      <a href="./day8.html" class="py-2 px-3 rounded-xl text-xs font-bold text-center whitespace-nowrap text-stone-600 hover:bg-stone-100">Day 8</a>
+    </div>
+
+    <!-- Day Header & Route Card -->
+    <section class="bg-white rounded-3xl p-5 border border-[#E2E8F0] shadow-soft space-y-4">
+      <div class="space-y-2">
+        <div class="flex items-center justify-between">
+          <span class="bg-[#FEF3C7] text-[#92400E] font-black px-3 py-1 rounded-xl text-xs">
+            DAY 2 • 2026 / 12 / 20 (日)
+          </span>
+          <div class="flex items-center gap-1">
+            <a href="./day1.html" class="p-1.5 rounded-lg border border-stone-200 hover:bg-stone-100 text-[#1E293B]" title="返回 Day 1">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            </a>
+            <a href="./day3.html" class="p-1.5 rounded-lg border border-stone-200 hover:bg-stone-100 text-[#1E293B]" title="前往 Day 3">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <h2 class="text-xl font-black text-[#1E293B] font-serif-title leading-tight">
+          市政廳鐘琴 ➔ 慕尼黑王宮 ➔ 王宮聖誕村 ➔ 中世紀市集 ➔ Tollwood
+        </h2>
+
+        <div class="inline-flex items-center gap-1.5 bg-[#FAF8F5] px-3 py-1.5 rounded-full text-xs font-semibold text-[#166534] border border-stone-200">
+          <span>📍</span>
+          <span>瑪利亞廣場 → 王宮 → 統帥堂 → 王宮花園 → 聖誕村 → 中世紀市集 → Tollwood</span>
+        </div>
+      </div>
+
+      <!-- Real-Time Weather Widget -->
+      <div id="weather-widget" data-date="2026-12-20" data-lat="48.1411" data-lon="11.5779" data-timezone="Europe/Berlin" data-city="慕尼黑王宮 Residenz" data-fallback-temp="1°C" data-fallback-desc="冬日多雲 • 週日市集全開" data-fallback-range="高 2° / 低 -3°" class="bg-gradient-to-r from-[#F0FDF4]/70 via-[#FFFBEB] to-white p-3 rounded-2xl border border-[#BBF7D0] shadow-2xs">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2.5">
+            <span id="weather-icon" class="text-2xl animate-pulse">❄️</span>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <span id="weather-city" class="font-bold text-xs text-[#1E293B]">慕尼黑王宮 Residenz</span>
+                <span id="weather-badge" class="text-[9px] font-black bg-[#166534] text-white px-1.5 py-0.5 rounded-md tracking-wider">12/20 預報</span>
+              </div>
+              <span id="weather-desc" class="text-[11px] text-stone-600 font-medium">連線更新中...</span>
+            </div>
+          </div>
+          <div class="text-right">
+            <div id="weather-temp" class="text-xl font-black text-[#166534] leading-none">--°C</div>
+            <div id="weather-range" class="text-[10px] text-stone-500 font-bold mt-1">高 --° / 低 --°</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Essential Tips & Reminders -->
+    <section class="bg-[#FFFBEB] rounded-2xl p-4 border border-[#FDE68A] space-y-2">
+      <div class="flex items-center gap-1.5 text-[#92400E] font-black text-xs uppercase tracking-wider">
+        <span>💡</span> <span>Day 2 週日漫步小提醒</span>
+      </div>
+      <ul class="text-xs text-[#78350F] space-y-1.5 list-disc list-inside leading-relaxed">
+        <li><strong>週日商店公休、景點市集全開</strong>：百貨與超市不營業，但今天排的王宮、教堂、三大特色市集與餐廳全都正常開放！</li>
+        <li><strong>午餐彈性省時建議</strong>：13:30–14:15 逛完王宮與教堂若不想趕時間吃正餐，可先買輕食，或把肚子留到 <strong>15:00 王宮庭院聖誕村</strong> 邊逛邊吃熱湯＆烤腸！</li>
+        <li><strong>4 人交通省錢</strong>：傍晚若搭地鐵去 Tollwood，記得 4 人合買一張 <strong>MVV Zone M 團體日票</strong>（最多 5 人用）。</li>
+      </ul>
+    </section>
+
+    <!-- Timeline -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between px-1">
+        <h3 class="text-sm font-black text-[#1E293B] uppercase tracking-wider flex items-center gap-1.5">
+          <span>🕒</span> <span>詳細行程時間軸 (Timeline)</span>
+        </h3>
+        <a href="https://www.google.com/maps/search/?api=1&query=Residenz+Munich" target="_blank" class="text-xs font-bold text-[#9F1239] hover:underline">開啟 Google 地圖 ↗</a>
+      </div>
+
+      <div class="space-y-3.5">
+
+        <!-- 10:30 - 11:15 Glockenspiel -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-[#9F1239] bg-[#FFF1F2] px-2 py-0.5 rounded-md">10:30 – 11:15</span>
+            <span class="text-[11px] bg-amber-50 text-amber-700 font-bold px-1.5 py-0.5 rounded">🔔 11:00 準時開演</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">瑪利亞廣場：11:00 新市政廳鐘琴表演 (Glockenspiel)</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Rathaus-Glockenspiel+Munich" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-[#FAF8F5] border border-stone-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            提早 15 分鐘到廣場卡位（或找咖啡廳樓上視角），11:00 準時欣賞 32 尊真人比例彩繪木偶演出騎士比武與桶匠之舞，全程約 12–15 分鐘，結束後往北步行 7 分鐘即達王宮。
+          </p>
+        </div>
+
+        <!-- 11:30 - 13:30 Residenz -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-[#B45309] bg-[#FEF3C7] px-2 py-0.5 rounded-md">11:30 – 13:30</span>
+            <span class="text-[11px] bg-amber-100 text-[#92400E] font-bold px-1.5 py-0.5 rounded">👑 室內皇宮必訪</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">慕尼黑王宮 (Residenz München) 內部參觀 ⭐️</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Munich+Residenz" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-[#FAF8F5] border border-stone-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            德國規模最大的市區宮殿（冬季 10:00–17:00，週日照常開），剛好躲寒風吹暖氣！必看華麗到令人屏息的<strong>古物廳（Antiquarium）</strong>、貝殼洞庭院、祖先畫廊與皇室珍寶館（建議領免費中文語音導覽）。
+          </p>
+        </div>
+
+        <!-- 13:30 - 14:15 Feldherrnhalle & Theatinerkirche -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-[#9F1239] bg-[#FFF1F2] px-2 py-0.5 rounded-md">13:30 – 14:15</span>
+            <span class="text-[11px] bg-stone-100 text-stone-700 font-bold px-1.5 py-0.5 rounded">🏛️ 廣場建築＆輕食</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">統帥堂 (Feldherrnhalle)、鐵阿提納教堂、午餐</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Odeonsplatz+Munich" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-[#FAF8F5] border border-stone-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            走出王宮就是音樂廳廣場（Odeonsplatz）！欣賞義大利風格的<strong>統帥堂</strong>與明黃色外觀、純白雕花內裝的<strong>鐵阿提納教堂（Theatinerkirche）</strong>。午餐可於周邊快速解決，或先墊個肚子留給王宮聖誕村開吃。
+          </p>
+        </div>
+
+        <!-- 14:15 - 14:50 Hofgarten & English Garden -->
+        <div class="bg-white rounded-2xl p-4 border border-[#E2E8F0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-[#166534] bg-[#F0FDF4] px-2 py-0.5 rounded-md">14:15 – 14:50</span>
+            <span class="text-[11px] bg-emerald-50 text-emerald-700 font-bold px-1.5 py-0.5 rounded">🌲 公園散步 (可選)</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">王宮花園 (Hofgarten) ＆ 英國花園南端</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Eisbachwelle+Munich" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-[#FAF8F5] border border-stone-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            穿過對稱優雅的王宮花園與黛安娜神殿（Dianatempel）。若體力充沛且不太冷，可往東多走 8 分鐘到英國花園南端看世界奇觀——零度氣溫依然有人在衝浪的<strong>冰溪衝浪（Eisbachwelle）</strong>！
+          </p>
+        </div>
+
+        <!-- 15:00 - 16:00 Weihnachtsdorf Residenz -->
+        <div class="bg-gradient-to-br from-[#FFF1F2] to-white rounded-2xl p-4 border border-[#FECDD3] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-white bg-[#9F1239] px-2 py-0.5 rounded-md">15:00 – 16:00</span>
+            <span class="text-[11px] bg-rose-100 text-[#9F1239] font-bold px-1.5 py-0.5 rounded">🎄 市集 1：童話村</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">王宮庭院聖誕村 (Weihnachtsdorf im Kaiserhof)</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Weihnachtsdorf+Residenz+Munich" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-white border border-rose-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-700 leading-relaxed">
+            隱身在王宮皇帝庭院內的童話聖誕村！四面宮殿圍繞擋風超舒服，必看會動又會講故事的童話森林小屋、現場玻璃吹製工藝，還有必喝的<strong>火焰蘭姆熱紅酒（Feuerzangenbowle）</strong>與現烤香腸！
+          </p>
+        </div>
+
+        <!-- 16:00 - 17:30 Medieval Christmas Market -->
+        <div class="bg-gradient-to-br from-[#FFFBEB] to-white rounded-2xl p-4 border border-[#FDE68A] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-white bg-[#B45309] px-2 py-0.5 rounded-md">16:00 – 17:30</span>
+            <span class="text-[11px] bg-amber-100 text-[#92400E] font-bold px-1.5 py-0.5 rounded">🔥 市集 2：中世紀</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">Wittelsbacherplatz 中世紀聖誕市集 ⭐️</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Wittelsbacherplatz+Munich" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-white border border-amber-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-700 leading-relaxed">
+            從王宮走過去只要 5 分鐘！剛好卡在 <strong>16:20 天黑點起火把與柴火</strong>的魔幻時刻。全場攤主穿中世紀古裝，用厚實陶杯喝<strong>熱蜂蜜酒（Met）</strong>、吃炭火現烤香料烤肉串與起司麵包，氛圍跟其他市集完全不同！
+          </p>
+        </div>
+
+        <!-- 18:00 - 19:30 Tollwood -->
+        <div class="bg-gradient-to-br from-[#F0FDF4] to-white rounded-2xl p-4 border border-[#BBF7D0] shadow-soft space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-white bg-[#166534] px-2 py-0.5 rounded-md">18:00 – 19:30</span>
+            <span class="text-[11px] bg-emerald-100 text-[#166534] font-bold px-1.5 py-0.5 rounded">🎪 市集 3：暖氣帳篷 (可選)</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <h4 class="text-sm font-black text-[#1E293B]">Tollwood Winter Festival 冬季藝術節</h4>
+            <a href="https://www.google.com/maps/search/?api=1&query=Tollwood+Winterfestival+Theresienwiese" target="_blank" class="text-[11px] text-[#9F1239] font-bold hover:underline bg-white border border-emerald-200 px-2 py-0.5 rounded-lg whitespace-nowrap">導航 ➔</a>
+          </div>
+          <p class="text-xs text-stone-700 leading-relaxed">
+            從 Odeonsplatz 搭地鐵 U3/U6 約 15 分鐘至 Goetheplatz / Theresienwiese（十月啤酒節草坪）。超大<strong>室內暖氣帳篷</strong>裡聚集各國有機異國美食、手作藝品與現場演出，週日營業到 22:30，在裡面吃晚餐完全不怕吹冷風！
+          </p>
+        </div>
+
+        <!-- Night -->
+        <div class="bg-stone-50 rounded-2xl p-4 border border-stone-200/80 space-y-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-black text-stone-600 bg-stone-200 px-2 py-0.5 rounded-md">晚上</span>
+            <span class="text-[11px] text-stone-500 font-bold">🧳 返回住宿・打包行李</span>
+          </div>
+          <p class="text-xs text-stone-600 leading-relaxed">
+            回飯店收拾行李、把戰利品收好，明天搭 <strong>10:56 火車</strong>出發前往「聖誕市集之都」紐倫堡！
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Bottom Prev/Next Navigation -->
+    <div class="grid grid-cols-2 gap-2.5 pt-2">
+      <a href="./day1.html" class="py-3 px-4 bg-white hover:bg-stone-50 text-[#1E293B] font-bold text-xs rounded-2xl border border-[#E2E8F0] shadow-soft flex items-center justify-center gap-1 transition-all">
+        <span>← Day 1 慕尼黑</span>
+      </a>
+      <a href="./day3.html" class="py-3 px-4 bg-[#1E293B] hover:bg-slate-800 text-white font-bold text-xs rounded-2xl shadow-soft flex items-center justify-center gap-1 transition-all">
+        <span>Day 3 紐倫堡 ➔</span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 glass-nav px-6 py-2">
+    <div class="max-w-md mx-auto flex items-center justify-between text-[11px] font-bold text-stone-500">
+      <a href="index.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/></svg>
+        <span>首頁</span>
+      </a>
+      <a href="day1.html" class="flex flex-col items-center gap-1 text-[#9F1239]">
+        <svg class="w-5 h-5 text-[#9F1239]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <span>行程</span>
+      </a>
+      <a href="christmas_guide.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+        <span>市集攻略</span>
+      </a>
+      <a href="transport_guide.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <span>交通</span>
+      </a>
+    </div>
+  </nav>
+
+</body>
+</html>

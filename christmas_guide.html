@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>🎄 聖誕市集＆節期採買全攻略 | 德奧聖誕 Travel Companion</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./tripData.js"></script>
+  <script src="./js/app.js"></script>
+</head>
+<body class="bg-[#FAF8F5] text-[#1E293B] antialiased selection:bg-[#FFE4E6] selection:text-[#9F1239] min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 glass-header px-4 py-3 shadow-sm">
+    <div class="max-w-md mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <a href="index.html" class="p-2 -ml-2 rounded-full hover:bg-stone-200/50 text-[#1E293B] transition-colors" aria-label="返回首頁">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+        </a>
+        <div>
+          <h1 class="text-base font-black text-[#1E293B] leading-tight font-serif-title">聖誕市集＆採買攻略</h1>
+          <p class="text-[11px] text-stone-500 font-medium">10 大市集時間・平安夜生存・4 人自煮清單</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 bg-[#FFF1F2] px-2.5 py-1 rounded-full text-[11px] font-bold text-[#9F1239] border border-[#FECDD3]">
+        <span>🎄 必看秘笈</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-md mx-auto px-4 pt-4 space-y-6 w-full">
+
+    <!-- Section 1: 聖誕節期三大防雷法則 -->
+    <section class="bg-gradient-to-br from-[#FFF1F2] to-[#FFFBEB] rounded-3xl p-5 border border-[#FECDD3] shadow-soft space-y-3.5">
+      <div class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-xl bg-[#9F1239] text-white flex items-center justify-center text-sm font-black">🚨</span>
+        <div>
+          <h2 class="text-sm font-black text-[#881337]">聖誕節期三大防雷生存法則</h2>
+          <p class="text-[10px] text-rose-700 font-medium">週日休市・平安夜 13:00 關門・聖誕節公休</p>
+        </div>
+      </div>
+
+      <div class="space-y-2.5 text-xs leading-relaxed">
+        <div class="bg-white/90 p-3 rounded-2xl border border-rose-200/80 space-y-1">
+          <strong class="text-[#9F1239] block">1. 12/20 (日) 慕尼黑：德國週日商店全休</strong>
+          <p class="text-stone-700">超市、藥妝、百貨週日全部不開！但<strong>慕尼黑王宮、教堂、餐廳與所有聖誕市集照常營業</strong>。伴手禮（如 Dallmayr）記得在 <strong>12/19 (六)</strong> 19:30 前買齊。</p>
+        </div>
+
+        <div class="bg-white/90 p-3 rounded-2xl border border-rose-200/80 space-y-1">
+          <strong class="text-[#9F1239] block">2. 12/24 (四) 平安夜：超市 13:00 準時打烊！</strong>
+          <p class="text-stone-700">奧地利一般超市（SPAR / BILLA / HOFER）<strong>13:00 全關</strong>！因為 14:56 才到維也納，務必於<strong>上午 11:30 前在薩爾斯堡買齊 12/25 食材</strong>。維也納市政廳市集開到 <strong>18:30</strong>，晚上多數餐廳公休。</p>
+        </div>
+
+        <div class="bg-white/90 p-3 rounded-2xl border border-rose-200/80 space-y-1">
+          <strong class="text-[#166534] block">3. 12/25 (五) 聖誕節＆12/26 (六) 聖史蒂芬節</strong>
+          <p class="text-stone-700">全奧地利一般超市兩天皆公休！若臨時缺蛋奶或酒，僅能去交通樞紐救急超市：<strong>Wien Hbf / Wien Mitte 的 Interspar Pronto</strong> 或 <strong>Westbahnhof 站內超市</strong>（人多貨少，僅供補漏）。美泉宮與市政廳市集皆照常營業！</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive 4-Person Christmas Dinner Grocery Checklist -->
+    <section class="bg-white rounded-3xl p-5 border border-[#E2E8F0] shadow-soft space-y-3.5">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-8 h-8 rounded-xl bg-[#F0FDF4] text-[#166534] flex items-center justify-center text-sm font-black">🛒</span>
+          <div>
+            <h2 class="text-sm font-black text-[#1E293B]">4 人聖誕大餐採買清單</h2>
+            <p class="text-[10px] text-stone-500 font-medium">12/24 上午薩爾斯堡超市勾選用 • 自動儲存</p>
+          </div>
+        </div>
+        <span id="grocery-progress" class="text-[11px] font-black bg-[#F0FDF4] text-[#166534] px-2.5 py-1 rounded-full border border-[#BBF7D0]">
+          0 / 8 已採買
+        </span>
+      </div>
+
+      <!-- Add custom item form -->
+      <form id="grocery-add-form" class="flex gap-2">
+        <input type="text" id="grocery-new-input" placeholder="新增想煮的食材或零食（如：煙燻鮭魚）..." class="flex-1 text-xs px-3 py-2 rounded-xl border border-stone-300 focus:border-[#9F1239] focus:outline-none bg-stone-50" />
+        <button type="submit" class="bg-[#9F1239] hover:bg-[#881337] text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-2xs transition-all active-scale whitespace-nowrap">
+          ＋ 加入
+        </button>
+      </form>
+
+      <!-- Checklist container rendered by app.js -->
+      <div id="grocery-checklist" class="space-y-2"></div>
+
+      <div class="flex items-center justify-between pt-1">
+        <span class="text-[10px] text-stone-400">💡 建議帶 1–2 個折疊保冷袋／大環保袋上火車！</span>
+        <button onclick="resetGroceryChecklist()" class="text-[11px] font-bold text-stone-400 hover:text-[#9F1239] underline">重設清單</button>
+      </div>
+    </section>
+
+    <!-- Section 3: 熱紅酒＆市集必吃字典 + Pfand 押金杯攻略 -->
+    <section class="bg-white rounded-3xl p-5 border border-[#E2E8F0] shadow-soft space-y-3.5">
+      <div class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-xl bg-[#FEF3C7] text-[#B45309] flex items-center justify-center text-sm font-black">🍷</span>
+        <div>
+          <h2 class="text-sm font-black text-[#1E293B]">市集必吃必喝 ＆ 押金杯 (Pfand) 教學</h2>
+          <p class="text-[10px] text-stone-500 font-medium">德奧聖誕市集點餐不迷路</p>
+        </div>
+      </div>
+
+      <div class="bg-[#FFFBEB] p-3 rounded-2xl border border-[#FDE68A] text-xs text-[#78350F] leading-relaxed">
+        <strong>☕ 什麼是 Pfand（杯子押金）？</strong><br/>
+        買熱紅酒或熱可可時，除了酒錢（約 €4.5–5.5），會多收 <strong>€3–€5 陶瓷馬克杯押金</strong>。喝完把杯子拿回攤位可全額退押金；若超喜歡該城市限定造型（如愛心杯、靴子杯），直接帶回家當紀念品就對了！記得身上備妥<strong>歐元現金小鈔</strong>（部分小攤只收現金）。
+      </div>
+
+      <div class="grid grid-cols-2 gap-2.5 text-xs">
+        <div class="bg-stone-50 p-3 rounded-2xl border border-stone-200/70">
+          <span class="font-black text-[#9F1239] block">Glühwein / Punsch</span>
+          <p class="text-[11px] text-stone-600 mt-0.5">香料熱紅酒 / 奧地利水果潘趣酒（無酒精版叫 <strong>Kinderpunsch</strong>）</p>
+        </div>
+        <div class="bg-stone-50 p-3 rounded-2xl border border-stone-200/70">
+          <span class="font-black text-[#B45309] block">Feuerzangenbowle</span>
+          <p class="text-[11px] text-stone-600 mt-0.5">火鉗酒！燃燒蘭姆酒糖塊滴入熱紅酒，慕尼黑王宮市集必喝</p>
+        </div>
+        <div class="bg-stone-50 p-3 rounded-2xl border border-stone-200/70">
+          <span class="font-black text-[#1E293B] block">Drei im Weggla</span>
+          <p class="text-[11px] text-stone-600 mt-0.5">紐倫堡必吃！三根炭烤小香腸夾圓麵包配芥末醬</p>
+        </div>
+        <div class="bg-stone-50 p-3 rounded-2xl border border-stone-200/70">
+          <span class="font-black text-[#166534] block">Kaiserschmarrn</span>
+          <p class="text-[11px] text-stone-600 mt-0.5">奧地利皇家鬆餅碎，灑糖粉配梅子果醬，維也納市集必吃</p>
+        </div>
+        <div class="bg-stone-50 p-3 rounded-2xl border border-stone-200/70">
+          <span class="font-black text-[#9F1239] block">Lebkuchen</span>
+          <p class="text-[11px] text-stone-600 mt-0.5">紐倫堡百年傳統軟薑餅（推薦 Wicklein / Schmidt 鐵盒裝）</p>
+        </div>
+        <div class="bg-stone-50 p-3 rounded-2xl border border-stone-200/70">
+          <span class="font-black text-[#B45309] block">Gebrannte Mandeln</span>
+          <p class="text-[11px] text-stone-600 mt-0.5">現炒肉桂焦糖杏仁，暖手又香甜，4 人邊走邊分食剛剛好</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 整趟 10 大聖誕市集時刻總表 -->
+    <section class="bg-white rounded-3xl p-5 border border-[#E2E8F0] shadow-soft space-y-3.5">
+      <div class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-xl bg-[#FFF1F2] text-[#9F1239] flex items-center justify-center text-sm font-black">📍</span>
+        <div>
+          <h2 class="text-sm font-black text-[#1E293B]">行程沿線 10 大聖誕市集總覽</h2>
+          <p class="text-[10px] text-stone-500 font-medium">依造訪順序排列・含一鍵導航</p>
+        </div>
+      </div>
+
+      <div id="markets-directory" class="space-y-2.5 text-xs"></div>
+    </section>
+
+  </main>
+
+  <!-- Render Markets Directory from tripData.js -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('markets-directory');
+      if (!container || !window.christmasMarkets) return;
+      container.innerHTML = window.christmasMarkets.map((m, idx) => `
+        <div class="p-3 bg-stone-50 rounded-2xl border border-stone-200/70 space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[10px] font-black bg-[#FFF1F2] text-[#9F1239] px-2 py-0.5 rounded-md border border-rose-200">${m.day} • ${m.city}</span>
+            <a href="${m.mapUrl}" target="_blank" class="text-[11px] font-bold text-[#9F1239] hover:underline">導航 ➔</a>
+          </div>
+          <h3 class="text-xs font-black text-[#1E293B]">${idx + 1}. ${m.name}</h3>
+          <p class="text-[11px] font-bold text-[#B45309]">🕒 ${m.hours}</p>
+          <p class="text-[11px] text-stone-600 leading-relaxed">${m.highlight}</p>
+        </div>
+      `).join('');
+    });
+  </script>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 glass-nav px-6 py-2">
+    <div class="max-w-md mx-auto flex items-center justify-between text-[11px] font-bold text-stone-500">
+      <a href="index.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+        </svg>
+        <span>首頁</span>
+      </a>
+
+      <a href="day1.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+        </svg>
+        <span>行程</span>
+      </a>
+
+      <a href="christmas_guide.html" class="flex flex-col items-center gap-1 text-[#9F1239]">
+        <svg class="w-5 h-5 text-[#9F1239]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+        </svg>
+        <span>市集攻略</span>
+      </a>
+
+      <a href="transport_guide.html" class="flex flex-col items-center gap-1 hover:text-[#9F1239] transition-colors">
+        <svg class="w-5 h-5 text-current" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+        </svg>
+        <span>交通</span>
+      </a>
+    </div>
+  </nav>
+
+</body>
+</html>
