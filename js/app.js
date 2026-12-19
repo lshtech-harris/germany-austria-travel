@@ -20,6 +20,103 @@ function initApp() {
   initWeatherWidget();
   centerActiveDayTab();
   initGroceryChecklist();
+  renderDailySpotCards();
+}
+
+/**
+ * 渲染每日景點實景圖＋下拉展開深度攻略卡片 (比照九州版卡片設計)
+ */
+function renderDailySpotCards() {
+  const container = document.getElementById('daily-spots');
+  if (!container || !window.dailySpotsData) return;
+
+  const dayKey = container.getAttribute('data-day');
+  const spots = window.dailySpotsData[dayKey];
+  if (!spots || !spots.length) return;
+
+  const headerHtml = `
+    <div class="flex items-center justify-between px-1">
+      <h3 class="text-sm font-black text-[#1E293B] uppercase tracking-wider flex items-center gap-1.5">
+        <span>📸</span> <span>必訪景點圖鑑與深度介紹</span>
+      </h3>
+      <span class="text-[11px] font-bold text-[#9F1239] bg-[#FFF1F2] px-2.5 py-0.5 rounded-full border border-[#FECDD3]">
+        共 ${spots.length} 處 • 點擊展開 ▾
+      </span>
+    </div>
+  `;
+
+  const cardsHtml = spots.map((spot) => `
+    <article class="bg-white rounded-3xl overflow-hidden border border-[#E2E8F0] shadow-card transition-all duration-300">
+      <!-- Landmark Hero Photo -->
+      <div class="relative h-52 overflow-hidden bg-gradient-to-br from-[#1E293B] to-[#9F1239]">
+        <img src="${spot.image}" alt="${escapeHtml(spot.title)}" class="w-full h-full object-cover" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
+        <span class="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#1E293B] shadow-sm">
+          ${spot.badge}
+        </span>
+        <div class="absolute bottom-3 left-4 right-4 text-white">
+          <p class="text-[11px] font-medium text-stone-200 line-clamp-1">${spot.subtitle}</p>
+          <h4 class="text-lg font-black font-serif-title leading-tight mt-0.5">${spot.title}</h4>
+        </div>
+      </div>
+
+      <!-- Card Body -->
+      <div class="p-4 space-y-3.5">
+        <!-- 2-Column Summary Info Grid -->
+        <div class="grid grid-cols-2 gap-2.5 text-xs">
+          <div class="bg-[#FAF8F5] p-3 rounded-2xl border border-stone-200/70 space-y-0.5">
+            <span class="text-[10px] font-bold text-[#9F1239] uppercase block">門票 / 費用</span>
+            <span class="font-bold text-[#1E293B] leading-snug block">${spot.fee}</span>
+          </div>
+          <div class="bg-[#FAF8F5] p-3 rounded-2xl border border-stone-200/70 space-y-0.5">
+            <span class="text-[10px] font-bold text-[#166534] uppercase block">建議停留 / 時間</span>
+            <span class="font-bold text-[#1E293B] leading-snug block">${spot.duration}</span>
+          </div>
+        </div>
+
+        <!-- Expandable Details Accordion (下拉景點介紹資訊) -->
+        <details class="group bg-[#FAF8F5] rounded-2xl border border-stone-200/80 transition-all duration-300 overflow-hidden">
+          <summary class="flex items-center justify-between p-3.5 cursor-pointer select-none font-bold text-xs text-[#9F1239] hover:bg-[#FFF1F2]/70 transition-colors list-none">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-[#9F1239] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>點擊展開詳細景點介紹 ＆ 拍照攻略</span>
+            </div>
+            <svg class="w-4 h-4 transform group-open:rotate-180 transition-transform duration-300 text-[#9F1239] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </summary>
+
+          <div class="p-4 pt-3 border-t border-stone-200/60 text-xs space-y-3 text-stone-700 leading-relaxed bg-white">
+            <div class="space-y-1">
+              <strong class="text-[#1E293B] block font-black">✨ 景點特色 Highlights</strong>
+              <p>${spot.highlights}</p>
+            </div>
+            <div class="space-y-1">
+              <strong class="text-[#166534] block font-black">📸 最佳拍照視角 ＆ 時間</strong>
+              <p>${spot.photoTips}</p>
+            </div>
+            <div class="space-y-1">
+              <strong class="text-[#B45309] block font-black">💡 實用貼士 Tips</strong>
+              <p>${spot.tips}</p>
+            </div>
+          </div>
+        </details>
+
+        <!-- Full-Width Navigation Button -->
+        <a href="${spot.mapUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-[#1E293B] hover:bg-[#9F1239] text-white font-bold px-4 py-2.5 text-xs rounded-2xl shadow-soft transition-all active-scale">
+          <svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <span>${spot.title} 導航 (Google Maps)</span>
+        </a>
+      </div>
+    </article>
+  `).join('');
+
+  container.innerHTML = headerHtml + '<div class="space-y-4">' + cardsHtml + '</div>';
 }
 
 /**

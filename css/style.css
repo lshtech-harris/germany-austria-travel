@@ -141,3 +141,8 @@ body {
   text-decoration: line-through;
   opacity: 0.55;
 }
+
+/* Hide default Safari disclosure arrow inside <details><summary> */
+summary::-webkit-details-marker {
+  display: none;
+}
